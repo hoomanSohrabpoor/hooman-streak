@@ -1,5 +1,7 @@
 # Hooman Streak 🔥
 
+[![Tests](https://github.com/hoomanSohrabpoor/hooman-streak/actions/workflows/test.yml/badge.svg)](https://github.com/hoomanSohrabpoor/hooman-streak/actions/workflows/test.yml)
+
 A Duolingo-style streak widget for iPhone. I built it for my own daily plan: two hours of FastAPI practice and some English reading, every day. It keeps a streak, runs a timer for the FastAPI session, and nudges me with a daily quote until I start.
 
 It's a single JavaScript file for [Scriptable](https://scriptable.app), so it needs no Mac, no Xcode and no App Store account. I'm sharing it so anyone can read through the code and see how it works; the [How it works](#how-it-works) section is a good place to start.
@@ -72,7 +74,7 @@ Scriptable only runs on iOS, so the tests run the widget in Node.js against a fa
 npm test
 ```
 
-20 test scenarios, no dependencies (Node.js 18+).
+20 test scenarios, no dependencies (Node.js 18+). They also run on GitHub Actions on every push.
 
 ## Built with AI
 
@@ -83,3 +85,7 @@ I built this with Claude as an AI pair programmer. I described what I wanted, te
 - iOS decides when widgets refresh, so a tick can take a few minutes to show on the widget.
 - Lock screen widgets are monochrome; iOS doesn't allow colors there.
 - Widget buttons open Scriptable for a moment, because Scriptable widgets can't run actions in place like native iOS 17 widgets.
+
+## License
+
+[MIT](LICENSE)
